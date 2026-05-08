@@ -1,0 +1,9 @@
+**/node_modules/**
+package.json
+package-lock.json
+.editorconfig
+.gitignore
+.prettierignore
+.prettierrc
+.eslintrc
+development/css/*.css

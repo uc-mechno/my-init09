@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chrome でデバッグ",
+      "type": "chrome",
+      "request": "launch",
+      "file": "${file}",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "name": "Node.js でデバッグ",
+      "type": "node",
+      "request": "launch",
+      "program": "${file}",
+      "runtimeArgs": ["--experimental-vm-modules"],
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
